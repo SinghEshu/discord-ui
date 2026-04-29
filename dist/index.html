@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discord UI/2023</title>
+    <link rel="stylesheet" href="/dist/output.css">
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    
+    
+
+    <div class="overflow-x-hidden w-full ">
+
+        <!-- navbar -->
+        <div class="bg-[#404EED]">
+            <nav class="flex justify-between text-[#fff] items-center px-8 max-w-[1200px] h-[72px] mx-auto">
+                <div class="flex items-center  space-x-1  xl:px-0 ">
+                    <img src="/images/favicon.ico" width="50px">
+                    <h3 class="text-xl font-bold pb-1 tracking-wider">Discord</h3>
+                </div>
+                <ul class="flex space-x-4 font-[600] font-[16px] xl:flex hidden">
+                    <li class="hover:text-gray-800 transition-all duration-200 hover:underline"><a href="#">Download</a> </li>
+                    <li class="hover:text-gray-800 transition-all duration-200 hover:underline"><a href="#">Nitro</a></li>
+                    <li class="hover:text-gray-800 transition-all duration-200 hover:underline"><a href="#">Discover</a></li>
+                    <li class="hover:text-gray-800 transition-all duration-200 hover:underline "><a href="#">Safety</a></li>
+                    <li class="hover:text-gray-800 transition-all duration-200 hover:underline"><a href="#">Support</a> </li>
+                    <li class="hover:text-gray-800 transition-all duration-200 hover:underline"><a href="#">Blog</a></li>
+                    <li class="hover:text-gray-800 transition-all duration-200 hover:underline"><a href="#">Careers</a></li>
+                </ul>
+                <div class="hidden xl:flex">
+                    <a href="https://discord.com/" target="_blank">
+                        <button class="bg-white text-[14px]  font-[500] rounded-full px-4 py-2  text-black">Open Discord</button>
+                    </a>
+                </div>
+                <!-- hamburget option -->
+                <div class="xl:hidden block">
+                    <i class="fa-solid fa-bars text-[23px]"></i>
+                </div>
+            </nav>
+
+        </div>
+
+        <!-- hero section -->
+        <section class="relative w-full min-h-[450px]  bg-[#404EED]  overflow-x-hidden">
+            <img src="/images/Image0.svg" 
+               class="hidden xl:block   absolute bottom-0 top-auto z-0 scale-x-125" alt="" />
+            <img src="/images/Image1.svg" class="hidden xl:block absolute z-10 bottom-0 -right-[5%]" alt="" width="500px" />
+            <img src="/images/Image2.svg" class="hidden xl:block absolute z-10 bottom-0 -left-[5%]" alt="" width="560px" />
+            <!-- content box -->
+            <div class="max-w-[1200px] mx-auto xl:max-w-[900px] xl:h-[500px] text-center gap-y-6 z-20 mt-3 xl:px-0  xl:pt-[20px] text-white flex flex-col  ">
+                <h2 class="text-[34px] font-[800] xl:text-center text-left md:text-[55px]">IMAGINE A PLACE...</h2>
+                <p class="font-[400] text-lg w-[90%] leading-[26px] xl:text-center text-left z-20 xl:self-center xl:w-[90%] md:w-[70%]  md:text-[22px] md:leading-[32.5px]">...where you can belong to a school club, a gaming group, or a
+              worldwide art community. Where just you and a handful of friends can
+              spend time together. A place that makes it easy to talk every day
+              and hang out more often.</p>
+                <div class="font-[500] flex z-20 justify-center xl:block hidden items-center gap-[12] ">
+                    <button class="bg-white rounded-full text-black px-7 py-4 hover:text-[#404EED]"> <i class="fa-solid fa-download mr-2"></i>Download for Windows</button>
+                    <button class="bg-[#23272a] rounded-full text-white px-7 py-4">Open Discord in your browser</button>
+                </div>
+
+                <!-- Mobile/Tablet mode  -->
+                <div class="xl:hidden flex z-20">
+                    <button class="bg-white text-black px-7 py-4 rounded-full font-[500] hover:text-[#404EED]"><i class="fa-solid fa-download mr-2"></i>Download from Google Play</button>
+                </div>
+
+
+                <img src="/images/Image2.svg" class="block md:hidden ml-[-110px]" alt="" />
+    
+               <div class="hidden md:flex xl:hidden mr-[-150px] mt-[-16%] justify-end">
+                 <img src="/images/Image1.svg" class="w-[70%]" alt="" />
+               </div>
+               <!-- Mobile/Tablet Mode End -->
+            </div>
+        </section>
+
+        <!-- feature section -->
+        <section class="w-full relative ">
+            <div class="max-w-[1200px] mx-auto items-center px-7 py-14 md:py-30 flex flex-col md:flex-row">
+                <!-- left part -->
+                
+                    <div  class="md:w-[50%]">
+                        <img src="/images/section1Image.svg" >
+                    </div>
+                     <!-- right part -->
+                    
+                    <div class="md:w-[50%]">
+                        <div class=" gap-y-3 mx-auto md:w-[95%] xl:w-[60%]">
+                           <h1 class="font-[700] text-[20px] leading-[24px] sm:text-[24px] md:text-[42px] md:leading-[48px]  mt-5">Create an invite- only place where you belong</h1>
+                           <p class="font-[400] text-[16px] sm:text-[22px] mt-[20px] md:mt-0">Discord servers are organized into topic-based channels where you
+                            can collaborate, share, and just talk about your day without
+                             clogging up a group chat.</p>
+                        </div>
+                    </div>
+                    
+                
+                 
+            </div>
+        </section>
+
+        <!-- feature section 1 -->
+        <section class="relative w-full bg-[#f6f6f6]">
+            <div class="max-w-[1200px] mx-auto items-center flex flex-col md:flex-row px-7 py-14 md:py-30">
+                <!-- left part -->
+                 <div class="md:w-[50%]">
+                    <div class=" gap-y-3 mx-auto md:w-[95%] xl:w-[60%]">
+                        <h1 class="font-[700] text-[20px] leading-[24px] sm:text-[24px] md:text-[42px] md:leading-[48px]  mt-5">Where hanging out is easy</h1>
+                        <p class="font-[400] text-[16px] sm:text-[22px] mt-[20px] md:mt-0">Grab a seat in a voice channel when you're free. Friends in your
+                          server can see you're around and instantly pop in to talk without
+                           having to call.
+                        </p>
+                    </div>
+                 </div>
+
+                 <!-- right part -->
+                  <div class="md:w-[50%]">
+                    <img src="/images/section2Image.svg">
+                  </div>
+            </div>
+        </section>
+
+        <!-- feature section 2 -->
+          <section class="w-full relative ">
+            <div class="max-w-[1200px] mx-auto items-center px-7 py-14 md:py-30 flex flex-col md:flex-row">
+                <!-- left part -->
+                
+                    <div  class="md:w-[50%]">
+                        <img src="/images/section3Image.svg" >
+                    </div>
+                     <!-- right part -->
+                    
+                    <div class="md:w-[50%]">
+                        <div class=" gap-y-3 mx-auto md:w-[95%] xl:w-[60%]">
+                           <h1 class="font-[700] text-[20px] leading-[24px] sm:text-[24px] md:text-[42px] md:leading-[48px]  mt-5">From few to a fandom</h1>
+                           <p class="font-[400] text-[16px] sm:text-[22px] mt-[20px] md:mt-0">Get any community running with moderation tools and custom member
+                               access. Give members special powers, set up private channels, and
+                               more.
+                            </p>
+                        </div>
+                    </div>
+                    
+                
+                 
+            </div>
+        </section>
+
+        <!-- feature section 3 -->
+        <section class="bg-[#f6f6f6]">
+            <!-- content box -->
+            <div class="flex flex-col max-w-[1200px] mx-auto items-center py-10 px-5 md:py-24">
+                <h1 class="text-left md:text-center font-[800] text-[20px] md:text-[40px] leading-[19px] md:leading-[30px] ">RELIABLE TECH FOR STAYING CLOSE</h1>
+                <p class="text-[16px] leading-[26px] mt-[18px] md:w-[83%] md:text-center  md:text-[20px] md:leading-[32.5px]">Low-latency voice and video feels like you're in the same room. Wave
+                    hello over video, watch friends stream their games, or gather up and
+                     have a drawing session with screen share.</p>
+                <img src="/images/section4Image.svg" class="w-[80%]">
+                <div class="relative text-[26px] font-[700] flex flex-col items-center gap-y-8">
+                    <img src="/images/section5Image.svg" class="md:block hidden absolute z-0">
+                    <div class="md:text-center pt-[20px] leading-[28px] z-10 "> Ready to start your journey?</div>
+                    <button class="rounded-full bg-[#404EED] px-7 py-4 text-white font-[500] text-[20px] hidden md:block"><i class="fa-solid fa-download mr-2"></i>Download for Windows</button>
+
+                </div>
+
+                <div>
+                    <button class="rounded-full bg-[hsl(235,94%,57%)] hover:text-gray-800 mt-6 text-white font-[500] text-[20px] px-7 py-4 block md:hidden "><i class="fa-solid fa-download mr-2"></i>Download from Google Play</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- footer -->
+        <section class="bg-[#23272a] w-full relative">
+            <!-- content box -->
+            <div class=" max-w-[1200px] mx-auto gap-10 pb-10 pt-24 gap-[40px] flex flex-col">
+                <!-- box1 -->
+                <div class="flex w-full gap-[200px] text-[18px] pl-10 px-5 flex-col md:flex-row ">
+                    <!-- left part -->
+                    <div>
+                        <h1 class="text-[#404EED] font-[800] text-[32px] leading-[30px]">IMAGINE A <br>PLACE..</h1>
+                        <ul class="flex text-white text-[23px] flex-col md:flex-row gap-4">
+                            <li><a href="#"><i class="fa-brands fa-twitter"></i></a> </li>
+                            <li><a href="#"> <i class="fa-brands fa-instagram"></i></a></li>
+                            <li><a href="#"> <i class="fa-brands fa-square-facebook"></i></a></li>
+                            <li><a href="#"> <i class="fa-brands fa-youtube"></i></a></li>
+                        </ul>
+                    </div>
+                    <!-- right part -->
+                    <div class="flex space-x-6 justify-around  gap-[80px] flex-col md:flex-row ">
+                        <!-- column 1 --> 
+                        <div>
+                            <p class="text-[#404EED] ">Product</p>
+                            <ul>
+                                <li class=" text-white">Download</li>
+                                <li class=" text-white">Nitro</li>
+                                <li class=" text-white">Status</li>
+                            </ul>
+                        </div>
+                        <!-- column 2 -->
+                        <div>
+                            <p class="text-[#404EED] ">Company</p>
+                            <ul>
+                                <li class=" text-white">About</li>
+                                <li class=" text-white">Jobs</li>
+                                <li class=" text-white">Branding</li>
+                                <li class=" text-white">Newsroom</li>
+                            </ul>
+                        </div>
+                        <!-- column 3 -->
+                        <div>
+                            <p class="text-[#404EED] ">Resources</p>
+                            <ul>
+                                <li class=" text-white">Colleges</li>
+                                <li class=" text-white">Support</li>
+                                <li class=" text-white">safety</li>
+                                <li class=" text-white">Blog</li>
+                                <li class=" text-white">Feedback</li>
+                                <li class=" text-white">developers</li>
+                                <li class=" text-white">sreamKit</li>
+                                <li class=" text-white">Creators</li>
+                            </ul>
+                        </div>
+                        <!-- column 4 -->
+                        <div>
+                            <p class="text-[#404EED] ">Policies</p>
+                            <ul>
+                                <li class=" text-white">Terms</li>
+                                <li class=" text-white">Privacy</li>
+                                <li class=" text-white">Cookie Settings</li>
+                                <li class=" text-white">Guidelines</li>
+                                <li class=" text-white">Acknowledgement</li>
+                                <li class=" text-white">Licenses</li>
+                                <li class=" text-white">Moderation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- box2 -->
+                 <div class="w-full h-1 bg-[#404EED] flex-col md:flex-row"></div>
+
+                <!-- box3 -->
+                <div class="flex justify-between flex-col md:flex-row">
+                    <div class="flex">
+                        <img src="/images/logo.svg">
+                        
+                    </div>
+                    <a href="#"><button class="xl:block hidden rounded-full bg-[#404EED] hover:bg-blue-400 hover:text-gray-800 mt-4 text-white font-bold text-[16px] px-5 py-2" >Sign Up</button></a>
+                    
+                </div>
+
+                <div class="xl:hidden block">
+                    <button class="rounded-full bg-[#404EED] hover:bg-blue-400 hover:text-gray-800 mt-4 text-white font-bold text-[16px] px-5 py-2">Download</button>
+                </div>
+            </div>
+        </section>
+      
+
+    </div>
+</body>
+</html>
